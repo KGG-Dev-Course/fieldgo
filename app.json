@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "fieldgo",
+    "name": "FieldGo",
     "slug": "fieldgo",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -16,10 +16,38 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.example.fieldgo"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "FieldGo uses your photos to send documents to the office.",
+          "cameraPermission": "FieldGo uses the camera to photograph delivery documents and invoices.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#1F5FBF"
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "fieldgo",
+    "extra": {
+      "apiUrl": "http://127.0.0.1:4000"
+    },
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
